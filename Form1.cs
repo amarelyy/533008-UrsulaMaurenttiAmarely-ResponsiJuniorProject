@@ -39,9 +39,15 @@ namespace CaseStudyA
 
         }
 
+        public void Devname (string devname)
+        { 
+            InitializeComponent ();
+        }
+
         private void InputDevName_TextChanged(object sender, EventArgs e)
         {
-
+            Devname devname = new Devname();
+            MessageBox.Show("Developer Name: " + devname.GetDevName());
         }
 
         private void DrpdwnProject_SelectedItemChanged(object sender, EventArgs e)
